@@ -1,3 +1,3 @@
-Welcome to the surveyequivalence wiki!
+* * Welcome to the surveyequivalence wiki!
 
 - Who is allowed to edit this?
